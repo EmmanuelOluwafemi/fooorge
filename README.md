@@ -31,9 +31,8 @@ The global creator economy is valued at over **$100 billion**, yet the infrastru
 
 Fooorge is built on the **Anchor** framework for Solana. It uses a modular architecture with Program Derived Addresses (PDAs) to manage state securely.
 
-<!-- ARCHITECTURE DIAGRAM START -->
-<!-- TODO: Add architectural diagram here showing the relationship between Profile, Tier, TierNFT, and RevenueVault -->
-<!-- ARCHITECTURE DIAGRAM END -->
+<img width="1611" height="1151" alt="fooorge (1)" src="https://github.com/user-attachments/assets/faffd119-ceee-44b2-8e15-33ac3f00e78e" />
+
 
 For a deep dive into the technical design, account structures, and instruction logic, please read our [Architecture Guide](./ARCHITECTURE.md).
 
